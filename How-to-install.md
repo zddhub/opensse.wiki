@@ -9,6 +9,24 @@ make
 make install
 ```
 
+# How to use
+
+You can use OpenSSE library in your project with:
+```sh
+INCLUDEPATH += -I/usr/local/include
+LIBS += -L/usr/local/lib/ \
+            -lopencv_core -lopencv_imgproc -lopencv_imgcodecs -lopencv_highgui -lopencv_features2d -lopencv_ml \
+            -lboost_thread -lboost_system \
+            -lopensse
+}
+```
+
+and include
+
+```
+#include "opensse/opensse.h"
+```
+
 # OpenSSE command
 
 OpenSSE includes a convenient command `sse` to help to play with it after installed.
