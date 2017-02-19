@@ -39,4 +39,4 @@ make
 
 # SketchSearchDemo Screenshot
 
-[SketchSearchDemo Screenshot](data/opensse.gif)
+[SketchSearchDemo Screenshot](https://cloud.githubusercontent.com/assets/6077698/23099779/808c1b08-f6aa-11e6-8df8-bf3a1f6fc6f2.gif)
