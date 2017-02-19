@@ -4,7 +4,7 @@ SketchSearchDemo (under `gui` folder) is the project for 3D object retrieval bas
 
 # Dependency
 
-SketchSearchDemo client-side is written by [Qt 5.1+](http://qt-project.org/), please install QT at first. And make sure `qmake` command in your PATH.
+SketchSearchDemo client-side is written by [Qt 5.1+](http://qt-project.org/), please install QT at first. And also make sure `qmake` command in your PATH.
 
 # Configuration
 
