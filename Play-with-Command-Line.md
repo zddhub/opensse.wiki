@@ -1,4 +1,4 @@
-You can test opensse through command line
+You can test OpenSSE through command line
 ```shell
 $ sse search -i ~/Database/SHREC12/2012_index_file -v ~/Database/SHREC12/vocabulary -d ~/Database/SHREC12/ -f ~/Database/SHREC12/2012_filelist -n 10 -o output
 ```
