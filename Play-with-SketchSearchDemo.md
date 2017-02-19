@@ -24,8 +24,9 @@ Before compile your SketchSearchDemo, You need configurate data via config.json 
 }
 ```
 
-Reference to [How to train data](https://github.com/zddhub/opensse/wiki/How-to-train-data) get your configuration files (2012_filelist, 2012_index_file and vocabulary).
-Note: Please use absolute path. This file will be copied to `/tmp/SketchSearchDemo/` directory after compiled.
+Refer to [How to train data](https://github.com/zddhub/opensse/wiki/How-to-train-data) get your configuration files (2012_filelist, 2012_index_file and vocabulary).
+
+*Note:* Please use absolute path. This file will be copied to `/tmp/SketchSearchDemo/` directory after compiled.
 
 # Compile SketchSearchDemo
 
