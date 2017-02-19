@@ -11,7 +11,7 @@ make install
 
 # How to use
 
-You can use OpenSSE library in your project with:
+You can use OpenSSE library in your code with:
 ```sh
 INCLUDEPATH += -I/usr/local/include
 LIBS += -L/usr/local/lib/ \
