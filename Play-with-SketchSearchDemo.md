@@ -36,3 +36,7 @@ mkdir release && cd release
 qmake -o Makefile ../SketchSearchDemo.pro
 make
 ```
+
+# SketchSearchDemo Screenshot
+
+[SketchSearchDemo Screenshot](data/opensse.gif)
