@@ -1,4 +1,4 @@
-# How to train data
+OpenSSE offers you a convenient command `sse` after installed.
 
 ## Database
 
