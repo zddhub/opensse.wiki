@@ -50,4 +50,5 @@ $ ./extract_and_quantize -d ~/Database/SHREC12/ -f ~/Database/SHREC12/2012_filel
 ```shell
 $ sse index -s ~/Database/SHREC12/2012_samples -o ~/Database/SHREC12/2012_index_file
 ```
-Now all data are ready.
+
+Now all data are ready. Go to [Play with Command Line](https://github.com/zddhub/opensse/wiki/Play-with-Command-Line) and [Play with SketchSearchDemo](https://github.com/zddhub/opensse/wiki/Play-with-SketchSearchDemo)
