@@ -6,3 +6,13 @@ This is an open source sketch search engine for 3D object retrieval based on ske
 
 In order to clearly show how to work, I used single thread and ascii encoding for file storage.
 
+
+* [Home](https://github.com/zddhub/opensse/wiki)
+* [How to install](https://github.com/zddhub/opensse/wiki/How-to-install)
+* [How to train data](https://github.com/zddhub/opensse/wiki/How-to-train-data)
+* [Play with Command Line](https://github.com/zddhub/opensse/wiki/Play-with-Command-Line)
+* [Play with SketchSearchDemo](https://github.com/zddhub/opensse/wiki/Play-with-SketchSearchDemo)
+* [Evaluation](https://github.com/zddhub/opensse/wiki/Evaluation)
+* [Thanks](https://github.com/zddhub/opensse/wiki/Thanks)
+* [Donate](https://github.com/zddhub/opensse/wiki/Donate)
+* [ChangeLog](https://github.com/zddhub/opensse/wiki/ChangeLog)
