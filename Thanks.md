@@ -1,4 +1,4 @@
-Thanks below works make OpenSSE work well.
+Thanks below works make OpenSSE work well:
 
 - [Mathias Eitz](http://cybertron.cg.tu-berlin.de/eitz/)
 - [Szymon Rusinkiewicz](http://www.cs.princeton.edu/~smr/)
