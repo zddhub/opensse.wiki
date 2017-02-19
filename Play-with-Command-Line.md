@@ -22,4 +22,4 @@ You will get a interactive interface, like:
 >> q
 ```
 
-*Notice:* To make sure line drawing images correspond to 3d models, please copy `../opensse/data/view/` to you execute file path.
+*Notice:* To make sure line drawing images correspond to 3d models.
