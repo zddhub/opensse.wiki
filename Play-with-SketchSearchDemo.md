@@ -1,0 +1,37 @@
+# SketchSearchDemo
+
+SketchSearchDemo (under `gui` folder) is the project for 3D object retrieval based on sketch image as input, that implements [Mathias Eitz's works](http://cybertron.cg.tu-berlin.de/eitz/projects/sbsr/) on SIGGRAPH 2012.
+
+# Dependency
+
+SketchSearchDemo is written by [Qt 5.1+](http://qt-project.org/), please install QT at first. And make sure `qmake` command in your PATH.
+
+# Configuration
+
+Before compile your SketchSearchDemo, You need configurate data via config.json (under `gui/SketchSearchDemo/`) like that:
+
+```json
+{
+    "searcher":
+    {
+        "indexfile": "/Users/zddhub/Database/SHREC12/2012_index_file",
+        "filelist": "/Users/zddhub/Database/SHREC12/2012_filelist",
+        "vocabulary": "/Users/zddhub/Database/SHREC12/vocabulary",
+        "rootdir": "/Users/zddhub/Database/SHREC12/",
+        "results_num": "12",
+        "views_num": "102"
+    }
+}
+```
+
+Reference to [How to train data](https://github.com/zddhub/opensse/wiki/How-to-train-data) get your configuration files (2012_filelist, 2012_index_file and vocabulary).
+Note: Please use absolute path. This file will be copied to `/tmp/SketchSearchDemo/` directory after compiled.
+
+# Compile SketchSearchDemo
+
+```sh
+cd gui/SketchSearchDemo
+mkdir release && cd release
+qmake -o Makefile ../SketchSearchDemo.pro
+make
+```
