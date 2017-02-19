@@ -6,6 +6,8 @@ SketchSearchDemo (under `gui` folder) is the project for 3D object retrieval bas
 
 SketchSearchDemo client-side is written by [Qt 5.1+](http://qt-project.org/), please install QT at first. And also make sure `qmake` command in your PATH.
 
+Please also [install OpenSSE library](https://github.com/zddhub/opensse/wiki/How-to-install) before you start.
+
 # Configuration
 
 Before compile your SketchSearchDemo, You need configurate data via config.json (under `gui/SketchSearchDemo/`) like that:
