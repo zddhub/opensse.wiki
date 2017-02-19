@@ -5,3 +5,4 @@
 * [Play with SketchSearchDemo](https://github.com/zddhub/opensse/wiki/Play-with-SketchSearchDemo)
 * [Evaluation](https://github.com/zddhub/opensse/wiki/Evaluation)
 * [Thanks](https://github.com/zddhub/opensse/wiki/Thanks)
+* [Donate](https://github.com/zddhub/opensse/wiki/Donate)
