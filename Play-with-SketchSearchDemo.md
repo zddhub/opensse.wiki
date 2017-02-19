@@ -44,3 +44,5 @@ make
 See more search results, please click [demo videos](http://opensse.com)
 
 ![SketchSearchDemo Screenshot](https://cloud.githubusercontent.com/assets/6077698/23099779/808c1b08-f6aa-11e6-8df8-bf3a1f6fc6f2.gif)
+
+By the way, press 'C' in sketch pad, You will clear the sketch and draw next one.
