@@ -1,4 +1,4 @@
-OpenSSE core library is a cross-platform library, that uses [OpenCV 3.0.0+](http://opencv.org/) and [boost 1.55.0](http://www.boost.org/). Please make sure you have above two libraries.
+OpenSSE core library is a cross-platform library, that uses [OpenCV 3.0.0+](http://opencv.org/) and [boost 1.55.0](http://www.boost.org/). Please make sure you have above two libraries before you start.
 
 You can compile and install it like below:
 
