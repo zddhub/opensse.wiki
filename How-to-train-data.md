@@ -20,7 +20,7 @@ Using my [another project](https://github.com/zddhub/trianglemesh), you will get
 
 - Step 1: Generate line drawing images filelist
 ```shell
-$ sse filelist -d ~/Database/SHREC12/ -f "*.jpg" -o ~/Database/SHREC12/2012_filelist
+$ sse filelist -d ~/Database/SHREC12/ -p "*.jpg" -o ~/Database/SHREC12/2012_filelist
 ```
 - Step 2: Extract descriptors
 ```shell
