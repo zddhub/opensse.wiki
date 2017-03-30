@@ -32,7 +32,7 @@ you will gain two files: `2012_features` and `2012_keypoints`.
 ```shell
 $ sse vocabulary -f ~/Database/SHREC12/2012_features -n 1000 -o ~/Database/SHREC12/vocabulary
 ```
-It will take you some times, but only need run once. or directly use my vocabulary under `../opensse/data/`.
+It will take you some time, but only need run this once. or directly use my vocabulary under `../opensse/data/`.
 
 ### Create inverted index file
 
