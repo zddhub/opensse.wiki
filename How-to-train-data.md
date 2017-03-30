@@ -14,7 +14,7 @@ You also can use your own models.
 
 ### Get line drawing views
 
-Using my [another project](https://github.com/zddhub/trianglemesh), you will get 102 views for each model.
+Using my [another project](https://github.com/zddhub/trianglemesh), you will get 102 views for each model. Please visit [this link](https://github.com/zddhub/trianglemesh#support-for-opensse) for details.
 
 ### Generate vocabulary
 
