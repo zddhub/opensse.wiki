@@ -41,7 +41,7 @@ make
 
 # SketchSearchDemo Screenshot
 
-After compiled, you will have our SketchSearchDemo app like blow:
+After compiled, you will have our SketchSearchDemo app under `bin` folder, open it like blow:
 
 ![SketchSearchDemo Screenshot](https://cloud.githubusercontent.com/assets/6077698/23099779/808c1b08-f6aa-11e6-8df8-bf3a1f6fc6f2.gif)
 
