@@ -47,7 +47,7 @@ After compiled, you will have our SketchSearchDemo app like blow:
 
 By the way, press 'C' in sketch pad, You will clear the sketch and draw next one.
 
-See more search results, please click [demo videos](http://opensse.com)
+See more search results, please click [demo videos](http://opensse.com).
 
 # Docker Support
 
