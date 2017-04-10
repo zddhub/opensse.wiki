@@ -9,7 +9,7 @@ make
 make install
 ```
 
-# How to use
+# How to use code
 
 You can use OpenSSE library in your code with:
 ```sh
