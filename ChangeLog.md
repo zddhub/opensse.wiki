@@ -1,3 +1,8 @@
+v1.2.0
+------
+* Remove boost from OpenSSE
+
+
 v1.1.0
 ------
 * Add docker support
