@@ -1,4 +1,4 @@
-OpenSSE core library is a cross-platform library, that uses [OpenCV 3.0.0+](http://opencv.org/). Please make sure you have installed [OpenCV 3.0.0+](http://opencv.org/) before you start.
+OpenSSE core library is a cross-platform library, that depends on [OpenCV 3.0.0+](http://opencv.org/). Please make sure you have installed [OpenCV 3.0.0+](http://opencv.org/) before you start.
 
 You can compile and install it like below:
 
