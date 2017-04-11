@@ -9,23 +9,6 @@ make
 make install
 ```
 
-# How to use code
-
-You can use OpenSSE library in your code with:
-```sh
-INCLUDEPATH += -I/usr/local/include
-LIBS += -L/usr/local/lib/ \
-            -lopencv_core -lopencv_imgproc -lopencv_imgcodecs -lopencv_highgui -lopencv_features2d -lopencv_ml \
-            -lopensse
-}
-```
-
-and include
-
-```
-#include "opensse/opensse.h"
-```
-
 # OpenSSE command
 
 OpenSSE includes a convenient command `sse` to help to play with it after installed.
@@ -46,3 +29,20 @@ Run 'sse <command> --help' for more information on a command.
 ```
 
 Now, go to [How to train data](https://github.com/zddhub/opensse/wiki/How-to-train-data) page, and try this command.
+
+# How to use code
+
+You can use OpenSSE library in your code with:
+```sh
+INCLUDEPATH += -I/usr/local/include
+LIBS += -L/usr/local/lib/ \
+            -lopencv_core -lopencv_imgproc -lopencv_imgcodecs -lopencv_highgui -lopencv_features2d -lopencv_ml \
+            -lopensse
+}
+```
+
+and include
+
+```
+#include "opensse/opensse.h"
+```
