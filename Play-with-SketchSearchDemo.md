@@ -16,10 +16,9 @@ Before compile your SketchSearchDemo, You need configurate data via config.json 
 {
     "searcher":
     {
-        "indexfile": "/Users/zddhub/Database/SHREC12/2012_index_file",
-        "filelist": "/Users/zddhub/Database/SHREC12/2012_filelist",
+        "indexfile": "/Users/zddhub/Database/SHREC12/index_file",
+        "filelist": "/Users/zddhub/Database/SHREC12/filelist",
         "vocabulary": "/Users/zddhub/Database/SHREC12/vocabulary",
-        "rootdir": "/Users/zddhub/Database/SHREC12/",
         "results_num": "12",
         "views_num": "102"
     }

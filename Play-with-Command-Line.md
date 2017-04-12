@@ -1,6 +1,6 @@
 You can test OpenSSE through command line
 ```shell
-$ sse search -i ~/Database/SHREC12/2012_index_file -v ~/Database/SHREC12/vocabulary -d ~/Database/SHREC12/ -f ~/Database/SHREC12/2012_filelist -n 10 -o output
+$ sse search -i index_file -v vocabulary -f filelist -n 10
 ```
 You will get a interactive interface, like:
 ```shell

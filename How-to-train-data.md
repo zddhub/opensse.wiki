@@ -20,17 +20,16 @@ Using my [another project](https://github.com/zddhub/trianglemesh), you will get
 
 - Step 1: Generate line drawing images filelist
 ```shell
-$ sse filelist -d ~/Database/SHREC12/ -p "*.jpg" -o ~/Database/SHREC12/2012_filelist
+$ sse filelist -d ~/Database/SHREC12/ -p "*.jpg" -o filelist
 ```
 - Step 2: Extract descriptors
 ```shell
-$ sse extract -d ~/Database/SHREC12/ -f ~/Database/SHREC12/2012_filelist -o ~/Database/SHREC12/2012_
+$ sse extract -f filelist -o features
 ```
-you will gain two files: `2012_features` and `2012_keypoints`.
 
 - Step 3: Generate vocabulary (optional)
 ```shell
-$ sse vocabulary -f ~/Database/SHREC12/2012_features -n 1000 -o ~/Database/SHREC12/vocabulary
+$ sse vocabulary -f features -n 1000 -o vocabulary
 ```
 It will take you some time, but only need run this once. or directly use my vocabulary under `../opensse/data/`.
 
@@ -38,17 +37,17 @@ It will take you some time, but only need run this once. or directly use my voca
 
 - Step 4: Quantize feature
 ```shell
-$ sse quantize -v ~/Database/SHREC12/vocabulary -f ~/Database/SHREC12/2012_features -o ~/Database/SHREC12/2012_samples
+$ sse quantize -v vocabulary -f features -o samples
 ```
 
 When dealing with large scale database, we can directly generate samples using `extract_and_quantize` command to reduce disk usage without feature files.
 ```shell
-$ ./extract_and_quantize -d ~/Database/SHREC12/ -f ~/Database/SHREC12/2012_filelist -v ~/Database/SHREC12/2012_filelist -v ~/Database/SHREC12/vocabulary -o ~/Database/SHREC12/2012_samples
+$ sse extract_and_quantize -f filelist -v vocabulary -o samples
 ```
 
 - Step 5: Create inverted index file
 ```shell
-$ sse index -s ~/Database/SHREC12/2012_samples -o ~/Database/SHREC12/2012_index_file
+$ sse index -s samples -o index_file
 ```
 
 Now all data are ready. Go to [Play with Command Line](https://github.com/zddhub/opensse/wiki/Play-with-Command-Line) and [Play with SketchSearchDemo](https://github.com/zddhub/opensse/wiki/Play-with-SketchSearchDemo).
