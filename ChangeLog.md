@@ -1,3 +1,8 @@
+v1.3.0
+------
+* Simplify sse command
+
+
 v1.2.0
 ------
 * Remove boost from OpenSSE
