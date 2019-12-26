@@ -7,6 +7,7 @@ OpenSSE offers you a convenient command `sse` after installed.
     ```shell
     $ mv ~/Download/Watertight_dataset/Extended ~/Database/SHREC12/
     ```
+  *Notice: Currently download link is unavailable, so you can download dataset from [opensse-demo](https://hub.docker.com/r/zddhub/opensse-demo) docker images.*
 
 - Or download [SHREC 2012](http://www.itl.nist.gov/iad/vug/sharp/contest/2012/SBR/data.html) 3D target dataset from [opensse-demo](https://hub.docker.com/r/zddhub/opensse-demo) docker images as below steps:
 
