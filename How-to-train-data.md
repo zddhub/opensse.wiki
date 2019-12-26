@@ -2,13 +2,33 @@ OpenSSE offers you a convenient command `sse` after installed.
 
 ## Database
 
-Database in [my demo](http://opensse.com) comes from [SHREC 2012](http://www.itl.nist.gov/iad/vug/sharp/contest/2012/SBR/data.html), download [3D target dataset](http://www.itl.nist.gov/iad/vug/sharp/contest/2012/SBR/Watertight_dataset.zip)(~112MB). We use models under `Watertight_dataset/Extended` folder.
+- Database in [my demo](http://opensse.com) comes from [SHREC 2012](http://www.itl.nist.gov/iad/vug/sharp/contest/2012/SBR/data.html), ~~download [3D target dataset](http://www.itl.nist.gov/iad/vug/sharp/contest/2012/SBR/Watertight_dataset.zip)(~112MB)~~. We use models under `Watertight_dataset/Extended` folder.
 
-```shell
-$ mv ~/Download/Watertight_dataset/Extended ~/Database/SHREC12/
-```
+    ```shell
+    $ mv ~/Download/Watertight_dataset/Extended ~/Database/SHREC12/
+    ```
 
-You also can use your own models.
+- Or download [SHREC 2012](http://www.itl.nist.gov/iad/vug/sharp/contest/2012/SBR/data.html) 3D target dataset from [opensse-demo](https://hub.docker.com/r/zddhub/opensse-demo) docker images as below steps:
+
+  1. Download docker image
+    ```shell
+    $ docker pull zddhub/opensse-demo
+    ```
+
+  2. Create docker container named `opensse-demo`
+
+    ```shell
+    $ docker run -it --name opensse-demo zddhub/opensse-demo /bin/bash
+    ```
+
+  3. Create a new terminal and copy dataset from docker containers
+
+    ```shell
+    docker cp opensse-demo:/Users/zdd/Database/SHREC12 ~/Database/
+    ```
+
+
+- Or you also can use your own models.
 
 ## Train data
 
