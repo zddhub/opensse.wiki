@@ -14,4 +14,5 @@ In order to clearly show how to work, I used single thread and ASCII encoding fo
 * [Evaluation](https://github.com/zddhub/opensse/wiki/Evaluation)
 * [Thanks](https://github.com/zddhub/opensse/wiki/Thanks)
 * [Donate](https://github.com/zddhub/opensse/wiki/Donate)
+* [PPT](./assets/sketch_search_zddhub.key)
 * [ChangeLog](https://github.com/zddhub/opensse/wiki/ChangeLog)
